@@ -1,0 +1,1 @@
+{"name": "Islandia 2027 · Guía de viaje", "short_name": "Islandia 2027", "description": "Ruta y guía de viaje", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#071c23", "theme_color": "#082a33", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}

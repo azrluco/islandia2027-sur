@@ -1,0 +1,38 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#071b23;color:#ecf5f4;font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.shell{max-width:800px;margin:0 auto;padding:0 18px 100px}.top{padding:26px 0 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#7ed2d6;font-weight:700}.hero{border:1px solid #2c4850;border-radius:22px;padding:29px 25px;background:radial-gradient(circle at 75% 0%,#275766 0,transparent 50%),linear-gradient(145deg,#133c49,#071c23);margin-bottom:18px}.hero h1{font-size:clamp(29px,6vw,44px);line-height:1.1;margin:12px 0}.hero p{color:#c3d5d7;margin:0}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:#9edbe0}.notice{background:#27372d;border:1px solid #53614b;padding:12px 15px;border-radius:12px;font-size:13px;color:#e3ead5;margin:16px 0}.tabs{position:fixed;bottom:0;left:0;right:0;background:#0e2933ee;backdrop-filter:blur(12px);border-top:1px solid #2d525c;display:flex;justify-content:center;z-index:4;padding:10px 10px max(10px,env(safe-area-inset-bottom))}.tabs-inner{width:min(800px,100%);display:flex;justify-content:space-around}.tab{background:transparent;border:0;color:#afc9cc;font-size:13px;padding:8px 17px;border-radius:12px}.tab.active{color:#071b23;background:#8fdbdd;font-weight:700}h2{font-size:24px;line-height:1.25;margin:26px 0 14px}h3{margin:4px 0;font-size:20px}p{margin:7px 0 12px}.muted{color:#a9c3c8;font-size:14px}.cards{display:grid;gap:13px}.card{background:#132e39;border:1px solid #31525a;border-radius:18px;padding:17px;display:block;width:100%;color:inherit;text-align:left}.card:focus-visible,.tab:focus-visible,.button:focus-visible{outline:3px solid #f1c789}.card:hover{border-color:#7dd8da}.card-top{display:flex;gap:14px;align-items:center}.num{width:42px;height:42px;display:grid;place-items:center;background:#245f71;border-radius:100%;font-weight:800;flex:none;color:#f4ffff}.flex{flex:1}.pill{font-size:12px;color:#b1eaeb;border:1px solid #376675;display:inline-block;padding:2px 10px;border-radius:20px}.stats{display:flex;flex-wrap:wrap;gap:8px;margin:11px 0}.stat{background:#0d2630;border-radius:9px;padding:7px 10px;font-size:13px}.stat strong{color:#d5f5f5}.photo{display:block;width:100%;height:230px;object-fit:cover;border-radius:15px;margin:12px 0;background:#22414a}.placeholder{display:grid;place-items:center;min-height:150px;background:linear-gradient(130deg,#245969,#142e39);border:1px dashed #648991;border-radius:15px;color:#c4e0e2;margin:12px 0}.button{display:inline-flex;align-items:center;justify-content:center;background:#2c9dbc;color:white;border:0;border-radius:12px;padding:12px 18px;font-weight:700;margin:7px 7px 7px 0}.secondary{background:#244650}.back{border:0;background:none;color:#a1dee1;padding:8px 0;font-weight:700}.section{background:#122e39;border:1px solid #30515d;border-radius:15px;padding:17px;margin:12px 0}.section h3{font-size:17px;color:#a8e7e5}.pre{white-space:pre-wrap}.search{width:100%;border-radius:12px;background:#122e39;color:white;border:1px solid #41636a;padding:12px;margin:8px 0 16px}.line{border-bottom:1px solid #34545b;padding:9px 0}.small{font-size:12px;color:#8db7be}.loading{padding:100px 25px;text-align:center}@media(min-width:650px){.cards.two{grid-template-columns:1fr 1fr}}
+/* Miniaturas editables desde Excel: icono_dia y miniatura_lugar */
+.thumb{width:42px;height:42px;flex:0 0 42px;display:inline-grid;place-items:center;overflow:hidden;border-radius:50%;background:#245f71;color:#f4ffff;font-weight:800;vertical-align:middle;border:1px solid #5c98a4;}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;}
+.thumb img[hidden],.thumb .thumb-fallback[hidden]{display:none!important;}
+.thumb-fallback{display:grid;place-items:center;width:100%;height:100%;line-height:1;}
+.place-heading{display:flex;align-items:center;gap:14px;margin:12px 0 8px;}
+.place-heading h2{margin:0;min-width:0;overflow-wrap:anywhere;}
+
+/* Seguimiento de visitas: persistente por navegador, no visible en otros dispositivos */
+.visit-card .card-top{gap:10px}.visit-checkbox{display:flex;align-items:center;justify-content:center;position:relative;flex:0 0 30px;height:38px;cursor:pointer}.visit-checkbox input{width:23px;height:23px;accent-color:#63d6bb;cursor:pointer;position:relative;z-index:1}.check-custom{display:none}
+.visit-detail{display:flex;flex:1;min-width:0;background:none;border:0;color:inherit;text-align:left;align-items:center;justify-content:space-between;gap:8px;padding:4px;cursor:pointer}.visit-detail .flex{min-width:0}.visit-detail h3{font-size:18px}.visit-arrow{font-size:28px;color:#9ad4d7}.visit-detail:focus-visible,.visit-checkbox input:focus-visible{outline:2px solid #f1c789;outline-offset:3px;border-radius:5px}
+.visit-card.is-completed{opacity:.68}.visit-card.is-completed h3{text-decoration:line-through}
+.progress-toggle{display:flex;gap:10px;align-items:center;background:#123642;border:1px solid #41636a;border-radius:12px;padding:12px 14px;margin:15px 0 7px;cursor:pointer;font-weight:600}.progress-toggle input{width:20px;height:20px;accent-color:#63d6bb;cursor:pointer}
+
+/* Cuatro pestañas en la barra móvil */
+.tabs-inner{gap:2px}.tab{font-size:12px;padding:8px 7px;white-space:nowrap}@media(max-width:370px){.tab{font-size:11px;padding:8px 4px}}
+
+/* Publicaciones — fichas editorial con miniatura redonda */
+.publication-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:16px;margin:18px 0 42px}
+.publication-title{margin:25px 0 12px}
+.publication-item{display:flex;align-items:center;gap:18px;padding:19px;border-radius:18px;border:1px solid #d5e5e6;text-decoration:none;color:inherit;background:#fff;box-shadow:0 4px 18px #123a480a;min-height:116px}
+.publication-item:hover,.publication-item:focus-visible{border-color:#16b89a;box-shadow:0 8px 24px #123a4819}
+.publication-avatar{width:76px;height:76px;flex:0 0 76px;border-radius:50%;object-fit:cover;background:#e1eff0;border:2px solid #e1f0ea}
+.publication-info{flex:1;min-width:0}.publication-info h3{font-size:16px;line-height:1.25;margin:3px 0 7px}
+.publication-info p{font-size:12px;line-height:1.45;color:#54717a;margin:0}
+.publication-category{font-size:10px;letter-spacing:.08em;font-weight:800;text-transform:uppercase;color:#168d79}
+.publication-chevron{font-size:28px;color:#4d8e88}
+@media(max-width:430px){.publication-item{padding:12px;gap:12px}.publication-avatar{width:64px;height:64px;flex-basis:64px}.tabs-inner{gap:1px}.tab{font-size:11px;padding:8px 4px}}
+
+/* Control de publicación por sección: pestañas visibles, pantalla de próximamente */
+.tab-locked{color:#89a0aa;opacity:.82}.tab-locked.active{color:#071b23;opacity:1}
+.coming-soon{background:radial-gradient(circle at 50% 0%,#1b5360,#0e2c37 70%);border:1px solid #2a6270;border-radius:24px;text-align:center;margin:38px 0 28px;padding:55px 26px;min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.coming-icon{font-size:48px;margin-bottom:14px}.coming-kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#79d5d5;font-weight:800}
+.coming-soon h1{font-size:clamp(30px,7vw,47px);margin:12px 0;color:#f3ffff}.coming-soon p{max-width:500px;color:#c0d7d9;font-size:16px;line-height:1.7;margin:0 0 23px}
+
+/* ISLANDIA 2027: titulos de publicaciones en naranja */
+.titulo-publicacion-naranja, .titulo-publicacion-naranja * { color: #E87512 !important; }

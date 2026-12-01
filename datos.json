@@ -1,0 +1,45 @@
+{
+  "dias": [],
+  "visitas": [],
+  "lugares": [],
+  "alojamientos": [],
+  "habitaciones": [],
+  "publicaciones": [
+    {
+      "id": "PUB002",
+      "imagen": "publicaciones/ReglaTresCapas/miniatura.png",
+      "titulo": "Regla de las 3 capas",
+      "html": "publicaciones/ReglaTresCapas/ReglaTresCapas.html",
+      "categoria": "Equipaje",
+      "resumen": "Que ropa llevar a Islandia"
+    }
+  ],
+  "control_contenidos": {
+    "dias": {
+      "visible": false,
+      "titulo": "Disponible Próximamente",
+      "mensaje": "La ruta detallada por días de viaje estará disponible próximamente."
+    },
+    "lugares": {
+      "visible": false,
+      "titulo": "Disponible Próximamente",
+      "mensaje": "Estamos preparando las fichas de los lugares."
+    },
+    "alojamientos": {
+      "visible": false,
+      "titulo": "Disponible Próximamente",
+      "mensaje": "Los alojamientos en ruta estarán disponibles próximamente."
+    },
+    "publicaciones": {
+      "visible": true,
+      "titulo": "Disponible Próximamente",
+      "mensaje": "Estamos preparando nuevas publicaciones sobre Islandia."
+    }
+  },
+  "meta": {
+    "titulo": "Islandia 2027 · Guía de viaje",
+    "aviso": "",
+    "grupo": "GRUPO 2",
+    "origen": "Ruta_Grupo2.xlsx"
+  }
+}
