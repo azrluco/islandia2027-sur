@@ -1,0 +1,6 @@
+La regla de las tres capas — Islandia 2027
+
+Publicar Regla_Tres_Capas.html y la carpeta fotos/ juntos.
+Abrir Regla_Tres_Capas.html en el navegador.
+Imágenes reales del DOCX original: son esquemas, no fotografías documentales.
+Todos los recursos se sirven por rutas relativas ./fotos/ .
